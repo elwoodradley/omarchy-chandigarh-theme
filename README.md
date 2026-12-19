@@ -1,6 +1,6 @@
 # Chandigarh
 
-A warm concrete ground with terracotta focus borders, sage green and deep blue. Two views of the High Court move from the reflecting pool to the sunbreakers.
+The High Court in Chandigarh gave me two ways to think about color. From across the water, painted columns divide the façade into broad planes. Up close, the concrete sunbreakers make a whole grid of light and dark with shadow alone. That’s where the warm ground and terracotta window borders came from.
 
 ![Omarchy theme simulation](preview.png)
 
