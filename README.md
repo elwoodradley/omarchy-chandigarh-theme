@@ -2,7 +2,13 @@
 
 The High Court in Chandigarh gave me two ways to think about color. From across the water, painted columns divide the façade into broad planes. Up close, the concrete sunbreakers make a whole grid of light and dark with shadow alone. That’s where the warm ground and terracotta window borders came from.
 
-![Omarchy theme simulation](preview.png)
+![Chandigarh desktop](preview.png)
+
+## Install
+
+```sh
+omarchy theme install https://github.com/elwoodradley/omarchy-chandigarh-theme
+```
 
 ## Wallpapers
 
@@ -13,4 +19,4 @@ Capitol adapts [Nicholas.iyadurai’s front elevation](https://commons.wikimedia
 
 Brise-Soleil reinterprets [Sanyam Bahga’s Capitol High Court](https://commons.wikimedia.org/wiki/File:Capitol_High_Court.jpg) as a close architectural study. Source and adaptation licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Both use AI-assisted recomposition, lighting and color changes. Details may differ from the building.
 
-Formatted for 3840 × 2160 displays. The preview is an Omarchy simulation.
+Formatted for 3840 × 2160 displays.
